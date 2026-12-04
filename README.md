@@ -43,3 +43,6 @@
 
 ### [myblog](https://github.com/Dontgoingforyou/myblog)
 Блог на Django 6 и PostgreSQL 16: посты, теги, комментарии с ответами, поиск по триграммам, обложки, RSS и sitemap. Письмо со ссылкой уходит в фоне. Один docker compose, pytest и flake8 в GitHub Actions.
+
+### [bookmarks](https://github.com/Dontgoingforyou/bookmarks)
+Сайт закладок на Django 6 и PostgreSQL 16: картинка с чужой страницы, лента подписок, лайки и рейтинг просмотров в Redis. Закладка браузера содержит сам скрипт, чужая страница его не блокирует. Просмотр одного зрителя считается раз в сутки, свой не считается. Один docker compose, pytest и flake8 в GitHub Actions.
